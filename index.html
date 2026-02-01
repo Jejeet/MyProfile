@@ -1,28 +1,24 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu"
-    />
-    <script
-      src="https://kit.fontawesome.com/3ba339cd73.js"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="stylesheet" href="styl.css" />
-    <title>Adewumi's Profile</title>
-  </head>
 
-  <body>
-    <header class="header">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+  <script src="https://kit.fontawesome.com/3ba339cd73.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styl.css" />
+  <title>Adewumi's Profile</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-container">
       <a href="#" class="logo">Adewumi Owonikoko</a>
 
       <span class="material-symbols-outlined" id="menu-icon"> menu </span>
@@ -30,16 +26,18 @@
       <nav class="navbar">
         <a href="#">Home</a>
         <a href="#about">About</a>
-          <a href="#portfolio"> Portfolio</a>
+        <a href="#portfolio"> Portfolio</a>
         <a href="#contact">Contact Me</a>
-      
+
         <a href=""></a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <!-- hero section -->
+  <!-- hero section -->
 
-    <section class="hero" id="hero">
+  <section class="hero" id="hero">
+    <div class="container hero-container">
       <div class="hero-img">
         <img src="./assets/Profile.jpeg" alt="Profile-image" />
       </div>
@@ -62,13 +60,15 @@
           <a href=""><i class="fa-brands fa-snapchat"></i></a>
           <a href=""><i class="fa-brands fa-facebook-f"></i></a>
         </div>
-        <a href="" class="btn">Download CV</a>
+        <a href="./assets/CV.txt" download class="btn">Download CV</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- about -->
+  <!-- about -->
 
-    <section class="about" id="about">
+  <section class="about" id="about">
+    <div class="container about-container">
       <div class="about-content">
         <h2 class="heading">About <span>Me</span></h2>
         <h3>I'm a <span>Mobile Developer</span></h3>
@@ -90,50 +90,54 @@
       <div class="about-img">
         <img src="./assets/Profile.jpeg" alt="About Image" />
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Portfolio -->
+  <!-- Portfolio -->
 
-    <section class="portfolio" id="portfolio">
+  <section class="portfolio" id="portfolio">
+    <div class="container">
       <h2 class="heading">My <span>Portfolio</span></h2>
 
       <div class="portfolio-container">
-       
-      <div class="portfolio-box" >
-      <h3>Ecommerce Website</h3>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
-          Magni quam quos tempora facere in eligendi officia corporis quae error
-          modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
-        </p>
-        <a href="#" class="btn"> View</a>
-     </div>
-      <div class="portfolio-box" >
-      <h3>Ecommerce Website</h3>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
-          Magni quam quos tempora facere in eligendi officia corporis quae error
-          modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
-        </p>
-        <a href="#" class="btn"> View</a>
-     </div>
-      <div class="portfolio-box" >
-      <h3>Ecommerce Website</h3>
-        <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
-          Magni quam quos tempora facere in eligendi officia corporis quae error
-          modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
-        </p>
-        <a href="#" class="btn"> View</a>
-     </div>
 
-      
-        
+        <div class="portfolio-box">
+          <h3>Ecommerce Website</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
+            Magni quam quos tempora facere in eligendi officia corporis quae error
+            modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
+          </p>
+          <a href="#" class="btn"> View</a>
+        </div>
+        <div class="portfolio-box">
+          <h3>Ecommerce Website</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
+            Magni quam quos tempora facere in eligendi officia corporis quae error
+            modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
+          </p>
+          <a href="#" class="btn"> View</a>
+        </div>
+        <div class="portfolio-box">
+          <h3>Ecommerce Website</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, cum!
+            Magni quam quos tempora facere in eligendi officia corporis quae error
+            modi? Consectetur iusto reiciendis officia! Optio illum laborum fugit?
+          </p>
+          <a href="#" class="btn"> View</a>
+        </div>
+
+
+
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
       <h2 class="heading">Contact <span> Me</span></h2>
 
       <form action="#">
@@ -145,26 +149,24 @@
           <input type="number" placeholder="Phone Number" />
           <input type="text" placeholder="Email Subject" id="" />
         </div>
-        <textarea
-          name="message"
-          id=""
-          cols="30"
-          rows="10"
-          placeholder="Your Message"
-        ></textarea>
+        <textarea name="message" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
         <input type="submit" value="Send Message" class="btn" />
       </form>
-    </section>
+    </div>
+  </section>
 
-    <!-- Footer  -->
-    <footer class="footer">
+  <!-- Footer  -->
+  <footer class="footer">
+    <div class="container">
       <div class="social-media">
         <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
         <a href=""><i class="fa-brands fa-github"></i></a>
         <a href=""><i class="fa-brands fa-snapchat"></i></a>
         <a href=""><i class="fa-brands fa-facebook-f"></i></a>
       </div>
-    </footer>
-    <script src="./script.js"></script>
-  </body>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+
 </html>
